@@ -1,0 +1,11 @@
+plugins {
+    id 'java-platform'
+}
+
+dependencies {
+    constraints {
+        api('com.fasterxml.jackson.core:jackson-databind') {
+            version { strictly '2.12.7' }
+        }
+    }
+}

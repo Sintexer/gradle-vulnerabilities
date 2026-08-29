@@ -1,0 +1,6 @@
+rootProject.name = 'graphscanner-target'
+
+include 'platform-bom'
+include 'common-lib'
+include 'catalog-service'
+include 'order-service'
