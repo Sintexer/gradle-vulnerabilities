@@ -17,12 +17,16 @@ repositories {
 }
 
 dependencies {
+    constraints {
+        implementation("org.apache.commons:commons-compress:1.26.0")
+        implementation("com.fasterxml.jackson.core:jackson-databind:2.18.9")
+    }
 	implementation platform('org.springframework.boot:spring-boot-dependencies:4.1.1')
 	implementation platform(project(':platform-bom'))
 
 	implementation project(':common-lib')
 
-	implementation 'commons-collections:commons-collections:3.2.1'
+	implementation 'commons-collections:commons-collections:3.2.2'
 
 	implementation 'org.springframework.boot:spring-boot-h2console'
 	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'

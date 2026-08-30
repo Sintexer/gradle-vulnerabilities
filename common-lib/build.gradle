@@ -3,6 +3,9 @@ plugins {
 }
 
 dependencies {
+    constraints {
+        implementation("com.fasterxml.jackson.core:jackson-core:2.18.8")
+    }
     api platform(project(':platform-bom'))
 
     api libs.commons.lang3
