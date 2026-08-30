@@ -14,12 +14,19 @@ jobs:
           distribution: temurin
           java-version: '17'
       - run: ./gradlew build
+      - run: ./gradlew cyclonedxBom
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sbom
+          path: build/reports/cyclonedx/bom.json
 
   vulnerability-scan:
+    needs: build
     permissions:
       contents: read
       security-events: write
       actions: read
     uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.5.0
     with:
+      download-artifact: sbom
       fail-on-vuln: false

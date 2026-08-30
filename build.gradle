@@ -1,3 +1,7 @@
+plugins {
+    id 'org.cyclonedx.bom' version '3.4.1'
+}
+
 subprojects {
     repositories {
         mavenCentral()
