@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "patches": [
+    {
+      "targetFile": "catalog-service/build.gradle",
+      "dependency": "com.fasterxml.jackson.core:jackson-databind",
+      "oldVersion": null,
+      "newVersion": "2.18.9",
+      "modulePath": ":catalog-service",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-3wrr-7qpf-2prh",
+        "GHSA-5jmj-h7xm-6q6v",
+        "GHSA-hgj6-7826-r7m5",
+        "GHSA-j3rv-43j4-c7qm",
+        "GHSA-jjjh-jjxp-wpff",
+        "GHSA-rgv9-q543-rqg4",
+        "GHSA-rmj7-2vxq-3g9f"
+      ],
+      "rationale": "Adding a constraint for jackson-databind to 2.18.9 resolves multiple vulnerabilities including SSRF and uncontrolled resource consumption. This version is the lowest available that clears all advisories."
+    },
+    {
+      "targetFile": "catalog-service/build.gradle",
+      "dependency": "commons-collections:commons-collections",
+      "oldVersion": "3.2.1",
+      "newVersion": "3.2.2",
+      "modulePath": ":catalog-service",
+      "changeKind": "REPLACE_VERSION",
+      "line": 25,
+      "remediationType": "DIRECT_BUMP",
+      "configurations": [
+        "compileClasspath",
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-6hgm-866r-3cjv",
+        "GHSA-fjq5-5j5f-mvxh"
+      ],
+      "rationale": "Bumping commons-collections to 3.2.2 resolves insecure deserialization vulnerabilities. This is the lowest clearing version available."
+    },
+    {
+      "targetFile": "catalog-service/build.gradle",
+      "dependency": "org.apache.commons:commons-compress",
+      "oldVersion": null,
+      "newVersion": "1.26.0",
+      "modulePath": ":catalog-service",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-4g9r-vxhx-9pgx",
+        "GHSA-7hfm-57qf-j43q",
+        "GHSA-crv7-7245-f45f",
+        "GHSA-mc84-pj99-q6hh",
+        "GHSA-xqfj-vm6h-2x34"
+      ],
+      "rationale": "Adding a constraint for commons-compress to 1.26.0 resolves denial of service and improper handling vulnerabilities. This version is the lowest available that clears all advisories."
+    },
+    {
+      "targetFile": "common-lib/build.gradle",
+      "dependency": "com.fasterxml.jackson.core:jackson-core",
+      "oldVersion": null,
+      "newVersion": "2.18.8",
+      "modulePath": ":common-lib",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "compileClasspath",
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-h46c-h94j-95f3",
+        "GHSA-r7wm-3cxj-wff9",
+        "GHSA-wf8f-6423-gfxg"
+      ],
+      "rationale": "Adding a constraint for jackson-core to 2.18.8 resolves memory disclosure and stack overflow vulnerabilities. This version is the lowest available that clears all advisories."
+    },
+    {
+      "targetFile": "common-lib/build.gradle",
+      "dependency": "com.fasterxml.jackson.core:jackson-databind",
+      "oldVersion": "2.12.7",
+      "newVersion": "2.18.9",
+      "modulePath": ":common-lib",
+      "changeKind": "REPLACE_VERSION",
+      "line": 10,
+      "remediationType": "DIRECT_BUMP",
+      "configurations": [
+        "compileClasspath",
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-3wrr-7qpf-2prh",
+        "GHSA-5jmj-h7xm-6q6v",
+        "GHSA-hgj6-7826-r7m5",
+        "GHSA-j3rv-43j4-c7qm",
+        "GHSA-jjjh-jjxp-wpff",
+        "GHSA-rgv9-q543-rqg4",
+        "GHSA-rmj7-2vxq-3g9f"
+      ],
+      "rationale": "Bumping jackson-databind to 2.18.9 resolves multiple vulnerabilities including SSRF and uncontrolled resource consumption. This version is the lowest available that clears all advisories."
+    },
+    {
+      "targetFile": "gradle/libs.versions.toml",
+      "dependency": "org.apache.commons:commons-compress",
+      "oldVersion": "1.20",
+      "newVersion": "1.26.0",
+      "modulePath": ":common-lib",
+      "changeKind": "REPLACE_VERSION",
+      "line": 2,
+      "remediationType": "DIRECT_BUMP",
+      "configurations": [
+        "compileClasspath",
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-4g9r-vxhx-9pgx",
+        "GHSA-7hfm-57qf-j43q",
+        "GHSA-crv7-7245-f45f",
+        "GHSA-mc84-pj99-q6hh",
+        "GHSA-xqfj-vm6h-2x34"
+      ],
+      "rationale": "Bumping commons-compress to 1.26.0 resolves denial of service and improper handling vulnerabilities. This version is the lowest available that clears all advisories."
+    },
+    {
+      "targetFile": "gradle/libs.versions.toml",
+      "dependency": "org.apache.commons:commons-lang3",
+      "oldVersion": "3.14.0",
+      "newVersion": "3.18.0",
+      "modulePath": ":common-lib",
+      "changeKind": "REPLACE_VERSION",
+      "line": 3,
+      "remediationType": "DIRECT_BUMP",
+      "configurations": [
+        "compileClasspath",
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-j288-q9x7-2f5v"
+      ],
+      "rationale": "Bumping commons-lang3 to 3.18.0 resolves an uncontrolled recursion vulnerability. This version is the lowest available that clears the advisory."
+    },
+    {
+      "targetFile": "order-service/build.gradle",
+      "dependency": "com.fasterxml.jackson.core:jackson-databind",
+      "oldVersion": null,
+      "newVersion": "2.18.9",
+      "modulePath": ":order-service",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-3wrr-7qpf-2prh",
+        "GHSA-5jmj-h7xm-6q6v",
+        "GHSA-hgj6-7826-r7m5",
+        "GHSA-j3rv-43j4-c7qm",
+        "GHSA-jjjh-jjxp-wpff",
+        "GHSA-rgv9-q543-rqg4",
+        "GHSA-rmj7-2vxq-3g9f"
+      ],
+      "rationale": "Adding a constraint for jackson-databind to 2.18.9 resolves multiple vulnerabilities including SSRF and uncontrolled resource consumption. This version is the lowest available that clears all advisories."
+    },
+    {
+      "targetFile": "order-service/build.gradle",
+      "dependency": "commons-collections:commons-collections",
+      "oldVersion": null,
+      "newVersion": "3.2.2",
+      "modulePath": ":order-service",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "compileClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-6hgm-866r-3cjv",
+        "GHSA-fjq5-5j5f-mvxh"
+      ],
+      "rationale": "Adding a constraint for commons-collections to 3.2.2 resolves insecure deserialization vulnerabilities. This is the lowest clearing version available."
+    },
+    {
+      "targetFile": "order-service/build.gradle",
+      "dependency": "commons-collections:commons-collections",
+      "oldVersion": null,
+      "newVersion": "3.2.2",
+      "modulePath": ":order-service",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-6hgm-866r-3cjv",
+        "GHSA-fjq5-5j5f-mvxh"
+      ],
+      "rationale": "Adding a constraint for commons-collections to 3.2.2 resolves insecure deserialization vulnerabilities. This is the lowest clearing version available."
+    },
+    {
+      "targetFile": "order-service/build.gradle",
+      "dependency": "org.apache.commons:commons-compress",
+      "oldVersion": null,
+      "newVersion": "1.26.0",
+      "modulePath": ":order-service",
+      "changeKind": "ADD_CONSTRAINT",
+      "line": null,
+      "remediationType": "CONSTRAINT_NEEDED",
+      "configurations": [
+        "runtimeClasspath"
+      ],
+      "vulnerabilityIds": [
+        "GHSA-4g9r-vxhx-9pgx",
+        "GHSA-7hfm-57qf-j43q",
+        "GHSA-crv7-7245-f45f",
+        "GHSA-mc84-pj99-q6hh",
+        "GHSA-xqfj-vm6h-2x34"
+      ],
+      "rationale": "Adding a constraint for commons-compress to 1.26.0 resolves denial of service and improper handling vulnerabilities. This version is the lowest available that clears all advisories."
+    }
+  ],
+  "unfixable": []
+}
