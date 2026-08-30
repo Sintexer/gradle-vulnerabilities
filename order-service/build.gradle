@@ -17,6 +17,9 @@ repositories {
 }
 
 dependencies {
+    constraints {
+        implementation("commons-collections:commons-collections:3.2.2")
+    }
 	implementation platform('org.springframework.boot:spring-boot-dependencies:4.1.1')
 	implementation platform(project(':platform-bom'))
 

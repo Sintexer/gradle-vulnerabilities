@@ -1,6 +1,6 @@
 [versions]
-commons-compress = "1.20"
-commons-lang3 = "3.14.0"
+commons-compress = "1.26.0"
+commons-lang3 = "3.18.0"
 
 [libraries]
 commons-compress = { module = "org.apache.commons:commons-compress", version.ref = "commons-compress" }
